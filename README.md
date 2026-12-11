@@ -1,13 +1,5 @@
-# BCS Business Development — Module Hub
+# BCS Associate Teaming Agreement
 
-Open the hub at the GitHub Pages link (index.html) in Chrome or Edge and pick a module:
+Open the GitHub Pages link (index.html) in Chrome or Edge. After the Banthia Consultancy splash screen, the Associate Teaming Agreement opens.
 
-1. GTP24 - Expansion Certificate
-2. ANLITS22 - Expansion Certificate
-3. VGIP26 - Incentive Calculator
-4. VGIP26 - Expansion Certificate
-5. BCS Scheme Benefit Calculator
-6. Client Handover Form (Sales to Process handover minutes)
-7. Associate Teaming Agreement
-
-Each module can also be opened directly by its file name. Nothing typed into a module is uploaded: entries stay in the user's browser and in the files they download.
+The agreement can also be opened directly at 07-associate-teaming-agreement.html. Nothing typed into it is uploaded: entries stay in the user's browser and in the files they download.
